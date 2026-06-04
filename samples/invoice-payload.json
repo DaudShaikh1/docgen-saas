@@ -1,0 +1,16 @@
+{
+  "company_name": "Acme Technologies Pvt Ltd",
+  "company_address": "Baner, Pune, Maharashtra 411045",
+  "invoice_number": "INV-2026-0042",
+  "invoice_date": "2026-06-04",
+  "due_date": "2026-07-04",
+  "customer_name": "Reliance Industries Ltd",
+  "customer_address": "Nariman Point, Mumbai 400021",
+  "customer_email": "accounts@reliance.com",
+  "line_items": [
+    { "description": "Software License - Annual", "quantity": 5, "unit_price": "₹12,000", "amount": "₹60,000" },
+    { "description": "Implementation Services",   "quantity": 10, "unit_price": "₹5,000",  "amount": "₹50,000" },
+    { "description": "Support & Maintenance",     "quantity": 1, "unit_price": "₹15,000", "amount": "₹15,000" }
+  ],
+  "total_amount": "₹1,25,000"
+}

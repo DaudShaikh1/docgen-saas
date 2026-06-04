@@ -1,0 +1,56 @@
+server:
+  port: 8080
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 26MB
+
+spring:
+  application:
+    name: docgen-saas
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/docgen
+    username: docgen
+    password: docgen123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2000ms
+
+jwt:
+  secret: "docgen-super-secret-key-for-hs256-minimum-32-chars-long"
+  expiry-ms: 86400000
+
+aws:
+  endpoint-override: http://localhost:4566
+  region: us-east-1
+  bucket: docgen-local
+  access-key: test
+  secret-key: test
+
+docgen:
+  max-template-size-bytes: 26214400
+  generation-timeout-seconds: 30
+
+logging:
+  level:
+    com.docgen: DEBUG
+    org.springframework.security: INFO
